@@ -15,3 +15,9 @@ Delete the "Sample Page" and "First Post" (Under Posts > All Posts & Pages > All
 Create a page named "About Wonderland" and "Archive"
 
 In "About Wonderland", fill in the extra info boxes with the relevant details. Leave the archive page empty.
+
+Under Settings > Reading, increase 'Blog pages show at most' to at least 20. This controls how many posts show on the homepage and archive page before the infinite scroll fires.
+
+Under Settings > Permalinks, set permalinks to 'Post name'.
+
+Under Portfolio > Type, create AV, Print, Digital & Archive as Types.
